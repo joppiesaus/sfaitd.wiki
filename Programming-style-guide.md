@@ -25,3 +25,6 @@ Use getters and setters only when needed.
 `public int Variable { get; private set; }`
 
 Not `public int Variable { get; set; }` but `public int Variable = 0;`
+
+### Other
+Never have an unclear name to anything. If inv means inventory, do inventory, not inv, because some people will have a hard time figuring inv out.
