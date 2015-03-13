@@ -1,5 +1,7 @@
 In case you contribute to the code of sfaitd, you should hold yourself to some conventions, because that makes the code easier to read and maintain.
 
+At the moment, the code does not hold on these conventions, because these were later implemented.
+
 ### Variables
 Private: `int somePrivateVariable = 0;`
 
