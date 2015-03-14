@@ -9,8 +9,8 @@ Public:  `public int somePublicVariable = 0;`
 
 ### Methods
 Roughly the same as variables, but when public, first letter gets upper-case.
-`void method(string argument)`
-`public void Method(string argument)`);
+Private: `void method(string argument)`
+Public: `public void Method(string argument)`
 
 Arguments: `public void DoStuff(int someArgument)`
 
