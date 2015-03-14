@@ -1,14 +1,16 @@
 In case you contribute to the code of sfaitd, you should hold yourself to some conventions, because that makes the code easier to read and maintain.
 
-At the moment, the code does not hold on these conventions, because these were later implemented.
+At the moment, not all code does not hold on these conventions, because these were later implemented. That doesn't mean you shouldn't hold on these conventions!
 
 ### Variables
 Private: `int somePrivateVariable = 0;`
 
-Public:  `public int SomePublicVariable = 0;`
+Public:  `public int somePublicVariable = 0;`
 
 ### Methods
-Naming same as variables.(`void method(string argument)`, `public void Method(string argument)`);
+Roughly the same as variables, but when public, first letter gets upper-case.
+`void method(string argument)`
+`public void Method(string argument)`);
 
 Arguments: `public void DoStuff(int someArgument)`
 
@@ -24,6 +26,7 @@ Example:
 
 ### Getters and setters
 Use getters and setters only when needed.
+Getters and setterers start always with an upper case letter.
 `public int Variable { get; private set; }`
 
 Not `public int Variable { get; set; }` but `public int Variable = 0;`
